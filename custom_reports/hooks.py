@@ -5,6 +5,16 @@ app_description = "custome report"
 app_email = "duxnandkishorkochkar@gmail.com"
 app_license = "mit"
 
+
+
+fixtures = [
+    {
+        "doctype": "Report",
+        "filters": [
+            ["name", "=", "Department Wise Indent Register"]
+        ]
+    }
+]
 # Apps
 # ------------------
 
